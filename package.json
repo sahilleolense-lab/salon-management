@@ -1,0 +1,28 @@
+{
+  "name": "shaukeens-salonos-enterprise",
+  "version": "2.4.0",
+  "description": "Enterprise Multi-Branch Luxury Salon Operating System (Mangomint Diary, Real-Time POS, Multi-Role RBAC, WhatsApp Cloud Desk & Stacked Architecture)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "docker:build": "docker compose build",
+    "docker:up": "docker compose up -d",
+    "docker:down": "docker compose down",
+    "docker:pause": "docker compose pause",
+    "docker:unpause": "docker compose unpause",
+    "docker:stop": "docker compose stop",
+    "docker:start": "docker compose start",
+    "docker:logs": "docker compose logs -f"
+  },
+  "keywords": [
+    "salon-management",
+    "pos",
+    "scheduling",
+    "mangomint-calendar",
+    "multi-branch-erp",
+    "luxury-salon",
+    "whatsapp-cloud-api"
+  ],
+  "author": "Sahil Kargutkar <sahilkargutkar@users.noreply.github.com>",
+  "license": "PROPRIETARY"
+}
