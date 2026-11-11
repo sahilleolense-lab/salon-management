@@ -93,25 +93,45 @@ Clicking **Switch / Logout** in the navigation header opens the authentication m
 
 ---
 
-## 🚀 Getting Started
+## 🚀 Zero-Dependency Quick Start (Works Immediately Out of the Box)
+
+This repository is engineered with **zero external npm dependencies** for the backend (`node:http`, `node:fs`, `node:path`). **No `npm install` step is required.**
 
 ### Prerequisites
-* **Node.js:** v18.0.0 or higher
-* **Docker & Docker Compose** *(optional for containerization)*
+* **Node.js:** v18.0.0 or higher (or **Docker & Docker Compose**)
 
-### 1. Run Natively on Localhost
+### Option 1: Run Natively on Localhost (Fastest — 1 Second Boot)
 ```bash
-# Clone the repository
-git clone <repo-url>
-cd salon-os
+# 1. Clone the repository
+git clone https://github.com/scalexlabs-io/Salon-Master.git
+cd Salon-Master
 
-# Start the native server
+# 2. Launch directly (No npm install required)
 node server.js
-# Or via npm:
+# Or:
 npm start
 ```
-The application will launch immediately at: **`http://localhost:3001`**  
-Health Check endpoint: **`http://localhost:3001/api/health`**
+👉 Open your browser to **`http://localhost:3001`**  
+👉 Health Check endpoint: **`http://localhost:3001/api/health`**
+
+---
+
+## 🧭 Reviewer Walkthrough: Testing All Features in 2 Minutes
+
+1. **Instant One-Click Role Switcher:**  
+   Use the quick role bar in the top header (`👑 Owner`, `🤝 Partner`, `🏢 Manager`, `🛎️ Reception`, `✂️ Stylist`, `💎 Guest`) or click **Switch / Logout** to test email/password authentication.
+2. **Timeframe & Date Shifting:**  
+   Toggle between `Today`, `Week`, `Month`, `Year`, and `All-Time (3Y)` in the reactive period bar to inspect consolidated metrics dynamically update.
+3. **Super Owner Suite (`Section 4.1`):**  
+   Explore the **10 stacked modules** on the left sidebar — including 9-branch comparison, partner RBAC governance, pricing engine, and SHA-256 tamper-proof audit trail.
+4. **Branch Partner Cockpit (`Section 4.2`):**  
+   Toggle **Access Policy Scope** between *📍 Mayfair Only* and *🌐 Full Network Visibility (9 Branches)* to see scoped equity draw metrics vs comparative network analytics. Notice Owner/Partner creation/deletion is strictly blocked per RBAC rules.
+5. **Branch General Manager Cockpit (`Section 4.3`):**  
+   Click **`2. Day / Week / Month Cal`** to inspect the **5 stacked sub-options** (`Live Operational Alerts`, `Day Diary 12-Chair Operations`, `Week View`, `Month Heatmap`, and `Capacity Policies`). Test **Module 7 (Expenses & PIN Auth)** by entering supervisor PIN **`1234`** to authorize a 20% VIP courtesy discount exception.
+6. **Front Desk & Live POS Synchronization:**  
+   Switch to **`🛎️ Reception`**, open the **Active POS Bill**, process checkout, and switch back to **`👑 Owner`** or **`✂️ Stylist`** to see net revenue and stylist commission split update live.
+7. **Luxury Design System & Theme Switcher:**  
+   Toggle between **`☀️ Clean`**, **`🌙 Dark`**, and **`🌲 Spa`** in the top-right header.
 
 ---
 
