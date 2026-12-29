@@ -103,8 +103,8 @@ This repository is engineered with **zero external npm dependencies** for the ba
 ### Option 1: Run Natively on Localhost (Fastest — 1 Second Boot)
 ```bash
 # 1. Clone the repository
-git clone https://github.com/scalexlabs-io/Salon-Master.git
-cd Salon-Master
+git clone https://github.com/sahilleolense-lab/salon-os.git
+cd salon-os
 
 # 2. Launch directly (No npm install required)
 node server.js
