@@ -1,4 +1,4 @@
-# 💎 SHAUKEENS SalonOS Enterprise Platform
+# 💎 Salon Management Enterprise Platform
 
 [![Node.js](https://img.shields.io/badge/Node.js-20.x_LTS-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
 [![Docker](https://img.shields.io/badge/Docker-Containerized-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
@@ -103,8 +103,8 @@ This repository is engineered with **zero external npm dependencies** for the ba
 ### Option 1: Run Natively on Localhost (Fastest — 1 Second Boot)
 ```bash
 # 1. Clone the repository
-git clone https://github.com/sahilleolense-lab/salon-os.git
-cd salon-os
+git clone https://github.com/sahilleolense-lab/salon-management.git
+cd salon-management
 
 # 2. Launch directly (No npm install required)
 node server.js
@@ -190,5 +190,5 @@ salon-os/
 ---
 
 ## 🛡️ License & Confidentiality
-Proprietary & Confidential. Designed for the **SHAUKEENS Salon Enterprise Network**.  
+Proprietary & Confidential. Designed for the **Salon Management Enterprise Platform**.  
 Unauthorized reproduction, distribution, or reverse engineering is strictly prohibited.
